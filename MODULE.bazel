@@ -26,9 +26,6 @@ libtorch_extension = use_extension("//third_party/libtorch:workspace.bzl", "libt
 libtorch_extension.configure(version = "2.8.0")
 use_repo(libtorch_extension, "libtorch")
 
-# matplot_pp_extention = use_extension("//third_party/matplotplusplus:workspace.bzl", "matplot_pp_extention")
-# use_repo(matplot_pp_extention, "matplot_pp")
-
 # Python setup
 python = use_extension("@rules_python//python/extensions:python.bzl", "python")
 python.toolchain(python_version = "3.13", is_default=True)
@@ -36,13 +33,6 @@ python.toolchain(python_version = "3.13", is_default=True)
 pip = use_extension("@rules_python//python/extensions:pip.bzl", "pip")
 pip.parse(hub_name = "pypi", download_only = True, python_version = "3.13", requirements_lock = "//src/py_modules:requirements_lock.txt",)
 use_repo(pip, "pypi")
-
-bazel_dep(name = "tensorboard_logger")
-git_override(
-    module_name = "tensorboard_logger",
-    commit = "f706838d41a19f328d89a1b2c7fdd92545894016",
-    remote = "https://github.com/cemlyn007/tensorboard_logger.git",
-)
 
 bazel_dep(name = "hedron_compile_commands", dev_dependency = True)
 git_override(

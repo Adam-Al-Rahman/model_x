@@ -1,14 +1,6 @@
 load("@rules_cc//cc:defs.bzl", "cc_library")
 
 cc_library(
-    name = "tb_log",
-    srcs = ["tensorboard/logger.cc"],
-    hdrs = ["tensorboard/logger.h"],
-    deps = ["@tensorboard_logger"],
-    visibility = ["//visibility:public"],
-)
-
-cc_library(
     name = "tokenizers",
     srcs = ["tokenizers/tokenizers.cc"],
 		hdrs = [
