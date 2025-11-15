@@ -31,7 +31,7 @@ int main(int argc, char **argv) {
       "entangling gate capabilities 🔥🧠; mid-circuit measurements "
       "🕵️‍♂️🔬 "
       "spatially separate ions to allow classical verification of quantum "
-      "advantage 🖥️🪐🔑 via Learning With Errors (LWE) and Computational Bell "
+      "advantage 🪐🔑 via Learning With Errors (LWE) and Computational Bell "
       "Test protocols 🎯🔐; together, these innovations push quantum computing "
       "toward solving previously intractable problems 💡🌟, making systems "
       "more efficient, reliable, interactive, and powerful 🚀💻✨.";
